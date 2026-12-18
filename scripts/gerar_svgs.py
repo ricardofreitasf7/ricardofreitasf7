@@ -354,14 +354,15 @@ def gerar_rodape():
 
 
 # ---------------------------------------------------------------- README
-def bloco_cards(perfil, status):
-    itens = [p for p in perfil["projetos"] if p["status"] == status]
+def bloco_cards(perfil):
+    ordem = {"no_ar": 0, "construcao": 1}
+    itens = sorted((p for p in perfil["projetos"] if p["status"] in ordem), key=lambda p: ordem[p["status"]])
     if not itens:
         return '<p align="center"><sub>Nada por aqui ainda.</sub></p>'
     linhas = []
     for p in itens:
         img = f'<img src="profile/projeto-{p["id"]}.svg" width="49%" alt="{e(p["nome"])}" />'
-        if status == "no_ar":
+        if p["status"] == "no_ar":
             img = f'<a href="https://github.com/{perfil["usuario"]}/{p["repo"]}">{img}</a>'
         linhas.append("  " + img)
     return '<p align="center">\n' + "\n".join(linhas) + "\n</p>"
@@ -391,17 +392,13 @@ def gerar_readme(perfil):
 
 <p align="center"><img src="profile/jornada.svg" width="880" alt="Jornada profissional" /></p>
 
-## <img src="profile/titulo-no-ar.svg" width="880" alt="03 / Serviços no ar" />
+## <img src="profile/titulo-projetos.svg" width="880" alt="03 / Projetos" />
 
-{bloco_cards(perfil, 'no_ar')}
-
-## <img src="profile/titulo-construcao.svg" width="880" alt="04 / Em construção" />
-
-{bloco_cards(perfil, 'construcao')}
+{bloco_cards(perfil)}
 
 <p align="center"><sub>A Vastera Distribuição é uma empresa fictícia. Os dados dos projetos são inventados ou vêm de datasets públicos citados em cada repositório.</sub></p>
 
-## <img src="profile/titulo-stack.svg" width="880" alt="05 / Tecnologias" />
+## <img src="profile/titulo-stack.svg" width="880" alt="04 / Tecnologias" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i={icones}&theme=dark&perline=15" alt="Python, FastAPI, PostgreSQL, Supabase, Docker, Linux, Azure, Git, GitHub, GitHub Actions, JavaScript, Node.js, Grafana, Prometheus, VS Code" />
@@ -409,11 +406,11 @@ def gerar_readme(perfil):
 
 <p align="center"><img src="profile/stack.svg" width="880" alt="Tecnologias" /></p>
 
-## <img src="profile/titulo-atividade.svg" width="880" alt="06 / Atividade" />
+## <img src="profile/titulo-atividade.svg" width="880" alt="05 / Atividade" />
 
 <p align="center"><img src="profile/atividade.svg" width="880" alt="Atividade no GitHub" /></p>
 
-## <img src="profile/titulo-contato.svg" width="880" alt="07 / Contato" />
+## <img src="profile/titulo-contato.svg" width="880" alt="06 / Contato" />
 
 <div align="center">
 
@@ -445,11 +442,10 @@ def main():
         "header.svg": gerar_cabecalho(perfil),
         "titulo-sobre.svg": gerar_titulo("01", "whoami", "Sobre"),
         "titulo-jornada.svg": gerar_titulo("02", "git log --oneline carreira", "Jornada", "azul"),
-        "titulo-no-ar.svg": gerar_titulo("03", "systemctl list-units --state=running", "Serviços no ar"),
-        "titulo-construcao.svg": gerar_titulo("04", "git checkout em-construcao", "Em construção", "amarelo"),
-        "titulo-stack.svg": gerar_titulo("05", "cat stack.json", "Tecnologias", "violeta"),
-        "titulo-atividade.svg": gerar_titulo("06", "tail -f atividade.log", "Atividade", "ciano"),
-        "titulo-contato.svg": gerar_titulo("07", "ping ricardo", "Contato"),
+        "titulo-projetos.svg": gerar_titulo("03", "systemctl list-units --type=projeto", "Projetos"),
+        "titulo-stack.svg": gerar_titulo("04", "cat stack.json", "Tecnologias", "violeta"),
+        "titulo-atividade.svg": gerar_titulo("05", "tail -f atividade.log", "Atividade", "ciano"),
+        "titulo-contato.svg": gerar_titulo("06", "ping ricardo", "Contato"),
         "sobre.svg": gerar_sobre(perfil),
         "jornada.svg": gerar_jornada(perfil),
         "stack.svg": gerar_stack(perfil),

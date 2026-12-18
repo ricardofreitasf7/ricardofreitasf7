@@ -18,21 +18,16 @@
 
 <p align="center"><img src="profile/jornada.svg" width="880" alt="Jornada profissional" /></p>
 
-## <img src="profile/titulo-no-ar.svg" width="880" alt="03 / Serviços no ar" />
+## <img src="profile/titulo-projetos.svg" width="880" alt="03 / Projetos" />
 
 <p align="center">
   <a href="https://github.com/ricardofreitasf7/radar-de-vagas"><img src="profile/projeto-radar.svg" width="49%" alt="Radar de Vagas" /></a>
-</p>
-
-## <img src="profile/titulo-construcao.svg" width="880" alt="04 / Em construção" />
-
-<p align="center">
   <img src="profile/projeto-conhecimento.svg" width="49%" alt="Vastera Conhecimento" />
 </p>
 
 <p align="center"><sub>A Vastera Distribuição é uma empresa fictícia. Os dados dos projetos são inventados ou vêm de datasets públicos citados em cada repositório.</sub></p>
 
-## <img src="profile/titulo-stack.svg" width="880" alt="05 / Tecnologias" />
+## <img src="profile/titulo-stack.svg" width="880" alt="04 / Tecnologias" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,supabase,docker,linux,azure,git,github,githubactions,js,nodejs,grafana,prometheus,vscode&theme=dark&perline=15" alt="Python, FastAPI, PostgreSQL, Supabase, Docker, Linux, Azure, Git, GitHub, GitHub Actions, JavaScript, Node.js, Grafana, Prometheus, VS Code" />
@@ -40,11 +35,11 @@
 
 <p align="center"><img src="profile/stack.svg" width="880" alt="Tecnologias" /></p>
 
-## <img src="profile/titulo-atividade.svg" width="880" alt="06 / Atividade" />
+## <img src="profile/titulo-atividade.svg" width="880" alt="05 / Atividade" />
 
 <p align="center"><img src="profile/atividade.svg" width="880" alt="Atividade no GitHub" /></p>
 
-## <img src="profile/titulo-contato.svg" width="880" alt="07 / Contato" />
+## <img src="profile/titulo-contato.svg" width="880" alt="06 / Contato" />
 
 <div align="center">
 
