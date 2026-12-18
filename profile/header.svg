@@ -31,13 +31,13 @@
 <rect x="241.5" y="238" width="191.5" height="70" rx="10" fill="#121826" fill-opacity=".9" stroke="#243042"/>
 <rect x="241.5" y="238" width="3" height="70" rx="1.5" fill="#3fe08a"/>
 <text x="257.5" y="258" class="mono" font-size="10.5" font-weight="600" fill="#8f9bb0" text-anchor="start" letter-spacing="1">PROJETOS NO AR</text>
-<text x="257.5" y="294" class="sans" font-size="30" font-weight="800" fill="#3fe08a" text-anchor="start" >0</text>
+<text x="257.5" y="294" class="sans" font-size="30" font-weight="800" fill="#3fe08a" text-anchor="start" >1</text>
 </g>
 <g class="entra" style="animation-delay:0.2s">
 <rect x="447.0" y="238" width="191.5" height="70" rx="10" fill="#121826" fill-opacity=".9" stroke="#243042"/>
 <rect x="447.0" y="238" width="3" height="70" rx="1.5" fill="#fbbf24"/>
 <text x="463.0" y="258" class="mono" font-size="10.5" font-weight="600" fill="#8f9bb0" text-anchor="start" letter-spacing="1">EM CONSTRUÇÃO</text>
-<text x="463.0" y="294" class="sans" font-size="30" font-weight="800" fill="#fbbf24" text-anchor="start" >2</text>
+<text x="463.0" y="294" class="sans" font-size="30" font-weight="800" fill="#fbbf24" text-anchor="start" >1</text>
 </g>
 <g class="entra" style="animation-delay:0.3s">
 <rect x="652.5" y="238" width="191.5" height="70" rx="10" fill="#121826" fill-opacity=".9" stroke="#243042"/>

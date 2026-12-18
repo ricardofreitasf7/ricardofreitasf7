@@ -20,12 +20,13 @@
 
 ## <img src="profile/titulo-no-ar.svg" width="880" alt="03 / Serviços no ar" />
 
-<p align="center"><sub>Nada por aqui ainda.</sub></p>
+<p align="center">
+  <a href="https://github.com/ricardofreitasf7/radar-de-vagas"><img src="profile/projeto-radar.svg" width="49%" alt="Radar de Vagas" /></a>
+</p>
 
 ## <img src="profile/titulo-construcao.svg" width="880" alt="04 / Em construção" />
 
 <p align="center">
-  <img src="profile/projeto-radar.svg" width="49%" alt="Radar de Vagas" />
   <img src="profile/projeto-conhecimento.svg" width="49%" alt="Vastera Conhecimento" />
 </p>
 
