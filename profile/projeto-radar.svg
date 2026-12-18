@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="430" height="170" viewBox="0 0 430 170" role="img" aria-label="Radar de Vagas: Coleta vagas em várias fontes, remove duplicadas e dá nota de aderência ao perfil, com testes.">
 <title>Radar de Vagas: Coleta vagas em várias fontes, remove duplicadas e dá nota de aderência ao perfil, com testes.</title>
 <rect x="0.5" y="0.5" width="429" height="169" rx="10" fill="#171a20" stroke="#2a2f38"/>
-<rect x="0.5" y="0.5" width="429" height="4" rx="2" fill="#f2c94c"/>
+<rect x="0.5" y="0.5" width="429" height="4" rx="2" fill="#5ed37a"/>
 <text x="18" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b93a3">AUTOMAÇÃO · DADOS</text>
-<rect x="301.8" y="16" width="110.2" height="20" rx="10" fill="none" stroke="#f2c94c"/>
-<circle cx="311.8" cy="26" r="5" fill="#f2c94c"></circle>
-<text x="320.8" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#f2c94c">EM CONSTRUÇÃO</text>
+<rect x="361.0" y="16" width="51.0" height="20" rx="10" fill="none" stroke="#5ed37a"/>
+<circle cx="371.0" cy="26" r="5" fill="#5ed37a"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="380.0" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5ed37a">NO AR</text>
 <text x="18" y="62" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#d8dbe2">Radar de Vagas</text>
 <text x="18" y="88" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b93a3">Coleta vagas em várias fontes, remove duplicadas</text>
 <text x="18" y="107" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b93a3">e dá nota de aderência ao perfil, com testes.</text>

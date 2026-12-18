@@ -15,13 +15,13 @@
 
 ## <img src="profile/titulo-no-ar.svg" width="880" alt="02 / Serviços no ar" />
 
-<p align="center"><sub>Nada por aqui ainda.</sub></p>
+<p align="center">
+  <a href="https://github.com/ricardofreitasf7/radar-de-vagas"><img src="profile/projeto-radar.svg" width="49%" alt="Radar de Vagas" /></a>
+</p>
 
 ## <img src="profile/titulo-construcao.svg" width="880" alt="03 / Em construção" />
 
-<p align="center">
-  <img src="profile/projeto-radar.svg" width="49%" alt="Radar de Vagas" />
-</p>
+<p align="center"><sub>Nada por aqui ainda.</sub></p>
 
 <p align="center"><sub>A Vastera Distribuição é uma empresa fictícia. Todos os dados dos projetos são inventados ou vêm de datasets públicos citados em cada repositório.</sub></p>
 
