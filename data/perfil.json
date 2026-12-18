@@ -6,11 +6,10 @@
   "linkedin": "https://www.linkedin.com/in/ricardo-freitas-2aa085208/",
   "curriculo_pdf": "curriculo/Ricardo_Freitas_Curriculo.pdf",
   "sobre": [
-    "Mais de 4 anos em suporte, redes e infraestrutura de TI.",
-    "Atuei como FDE interno: agentes com tool calling, servidor MCP,",
-    "RAG e automações com RPA e n8n levados para uso real.",
-    "Agora construo em público a série Vastera, uma empresa fictícia",
-    "onde cada projeto resolve a dor de um setor com IA."
+    "Profissional de TI em transição de especialização: da",
+    "infraestrutura para a IA aplicada. Levo agentes,",
+    "integrações e automações do protótipo para o uso real,",
+    "com o olhar de quem já sustentou operação."
   ],
   "indicadores": [
     {
@@ -50,7 +49,8 @@
         "APIs",
         "Testes"
       ],
-      "status": "construcao"
+      "status": "construcao",
+      "icone": "radar"
     },
     {
       "id": "conhecimento",
@@ -67,7 +67,7 @@
         "pgvector",
         "Evals"
       ],
-      "status": "planejado"
+      "status": "construcao"
     },
     {
       "id": "comercial",
@@ -120,5 +120,72 @@
       "Prometheus",
       "Git"
     ]
-  }
+  },
+  "digitando": "> construindo agentes de IA com Python, MCP e n8n",
+  "status_json": [
+    [
+      "foco",
+      "\"Agentes de IA · MCP\""
+    ],
+    [
+      "base",
+      "\"4+ anos em infra\""
+    ],
+    [
+      "stack",
+      "[\"Python\", \"n8n\", \"SQL\"]"
+    ],
+    [
+      "status",
+      "\"open to work\""
+    ]
+  ],
+  "destaques": [
+    [
+      "FOCO",
+      "Agentes de IA, MCP, RAG e automação",
+      "verde"
+    ],
+    [
+      "BASE",
+      "4+ anos em suporte, redes e infraestrutura",
+      "azul"
+    ],
+    [
+      "CONSTRUINDO",
+      "Série Vastera, uma empresa fictícia",
+      "amarelo"
+    ],
+    [
+      "IDIOMAS",
+      "Português nativo · Inglês intermediário",
+      "violeta"
+    ]
+  ],
+  "jornada": [
+    [
+      "2021–2025",
+      "Helpdesk N1/N2",
+      "Provedor de internet: redes,",
+      "fibra, AD e chamados"
+    ],
+    [
+      "2026",
+      "Infraestrutura",
+      "Suporte à infra de TI",
+      "e contas corporativas de IA"
+    ],
+    [
+      "2026",
+      "FDE interno",
+      "Servidor MCP, agente com",
+      "tool calling, RPA e n8n"
+    ],
+    [
+      "AGORA",
+      "Série Vastera",
+      "Projetos de IA em público,",
+      "um setor por vez"
+    ]
+  ]
 }

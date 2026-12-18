@@ -1,25 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-label="Ricardo Freitas: Infraestrutura → IA aplicada">
-<title>Ricardo Freitas: Infraestrutura → IA aplicada</title>
-<rect width="880" height="250" rx="14" fill="#0f1115" stroke="#2a2f38"/>
-<rect x="0" y="0" width="880" height="34" rx="14" fill="#171a20"/>
-<rect x="0" y="20" width="880" height="14" fill="#171a20"/>
-<line x1="0" y1="34" x2="880" y2="34" stroke="#2a2f38"/>
-<circle cx="22" cy="17" r="5" fill="#5ed37a"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
-<text x="36" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b93a3">painel / ricardofreitasf7 / visão geral</text>
-<text x="860" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b93a3">atualizado 18/12/2026</text>
-<text x="32" y="86" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#d8dbe2">Ricardo Freitas</text>
-<text x="32" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#5ed37a">Infraestrutura → IA aplicada</text>
-<text x="32" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b93a3">Agentes de IA · MCP · Automação · Integrações</text>
-<rect x="32.0" y="162" width="193.5" height="70" rx="8" fill="#171a20" stroke="#2a2f38"/>
-<text x="46.0" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b93a3">ANOS EM INFRA</text>
-<text x="46.0" y="218" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#5b9cf5">4+</text>
-<rect x="239.5" y="162" width="193.5" height="70" rx="8" fill="#171a20" stroke="#2a2f38"/>
-<text x="253.5" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b93a3">PROJETOS NO AR</text>
-<text x="253.5" y="218" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#5ed37a">1</text>
-<rect x="447.0" y="162" width="193.5" height="70" rx="8" fill="#171a20" stroke="#2a2f38"/>
-<text x="461.0" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b93a3">EM CONSTRUÇÃO</text>
-<text x="461.0" y="218" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f2c94c">0</text>
-<rect x="654.5" y="162" width="193.5" height="70" rx="8" fill="#171a20" stroke="#2a2f38"/>
-<text x="668.5" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b93a3">STATUS</text>
-<text x="668.5" y="214" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#5ed37a">Open to work</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-label="Ricardo Freitas: Infraestrutura → IA aplicada"><title>Ricardo Freitas: Infraestrutura → IA aplicada</title><defs><linearGradient id="gFundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0d13"/><stop offset="1" stop-color="#101623"/></linearGradient><pattern id="gGrade" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M 22 0 L 0 0 0 22" fill="none" stroke="#1a2333" stroke-width="1"/></pattern><radialGradient id="gBrilho" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3fe08a" stop-opacity=".35"/><stop offset="1" stop-color="#3fe08a" stop-opacity="0"/></radialGradient><radialGradient id="gBrilho2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4aa8ff" stop-opacity=".35"/><stop offset="1" stop-color="#4aa8ff" stop-opacity="0"/></radialGradient><linearGradient id="gNome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b8f5d2"/></linearGradient></defs><style>.mono{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}.sans{font-family:Inter, 'Segoe UI', Helvetica, Arial, sans-serif}@keyframes pisca{0%,49%{opacity:1}50%,100%{opacity:0}}.cursor{animation:pisca 1s infinite}@keyframes pulso{0%,100%{opacity:1}50%{opacity:.3}}.pulso{animation:pulso 2s infinite}@keyframes sobe{from{transform:scaleY(0)}to{transform:scaleY(1)}}.barra{transform-box:fill-box;transform-origin:bottom;animation:sobe .9s ease-out both}@keyframes entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.entra{animation:entra .6s ease-out both}</style>
+<rect width="880" height="330" rx="16" fill="url(#gFundo)"/>
+<rect width="880" height="330" rx="16" fill="url(#gGrade)" opacity=".55"/>
+<circle cx="150" cy="90" r="220" fill="url(#gBrilho)"/>
+<circle cx="760" cy="300" r="200" fill="url(#gBrilho2)"/>
+<rect x=".5" y=".5" width="879" height="329" rx="16" fill="none" stroke="#243042"/>
+<circle cx="24" cy="24" r="5" fill="#ff5f57"/><circle cx="42" cy="24" r="5" fill="#febc2e"/><circle cx="60" cy="24" r="5" fill="#28c840"/>
+<text x="80" y="28" class="mono" font-size="11" font-weight="400" fill="#566174" text-anchor="start" >grafana://ricardofreitasf7/visao-geral</text>
+<circle class="pulso" cx="740" cy="24" r="4" fill="#3fe08a"/>
+<text x="856" y="28" class="mono" font-size="11" font-weight="600" fill="#3fe08a" text-anchor="end" >ONLINE · BRASIL</text>
+<text x="36" y="112" class="sans" font-size="54" font-weight="800" fill="url(#gNome)" text-anchor="start" letter-spacing="-1.5">Ricardo Freitas</text>
+<text x="38" y="146" class="mono" font-size="14" font-weight="600" fill="#3fe08a" text-anchor="start" letter-spacing="2">INFRAESTRUTURA → IA APLICADA</text>
+<text x="38" y="172" class="sans" font-size="14" font-weight="400" fill="#8f9bb0" text-anchor="start" >Agentes de IA · MCP · Automação · Integrações</text>
+<text x="38" y="206" class="mono" font-size="14" font-weight="400" fill="#e6e9ef" text-anchor="start" >&gt; construindo agentes de IA com Python, MCP e n8n</text>
+<rect class="cursor" x="456.04999999999995" y="194" width="9" height="16" fill="#3fe08a"/>
+<rect x="530" y="60" width="326" height="160" rx="12" fill="#0e131e" fill-opacity=".92" stroke="#243042"/>
+<text x="546" y="84" class="mono" font-size="11" font-weight="400" fill="#566174" text-anchor="start" >perfil.json</text>
+<text x="546" y="110" class="mono" font-size="13" font-weight="400" fill="#8f9bb0" text-anchor="start" >{</text>
+<text x="560" y="132" class="mono" font-size="12.5"><tspan fill="#4aa8ff">"foco"</tspan><tspan fill="#8f9bb0">: </tspan><tspan fill="#3fe08a">&quot;Agentes de IA · MCP&quot;</tspan></text>
+<text x="560" y="152" class="mono" font-size="12.5"><tspan fill="#4aa8ff">"base"</tspan><tspan fill="#8f9bb0">: </tspan><tspan fill="#3fe08a">&quot;4+ anos em infra&quot;</tspan></text>
+<text x="560" y="172" class="mono" font-size="12.5"><tspan fill="#4aa8ff">"stack"</tspan><tspan fill="#8f9bb0">: </tspan><tspan fill="#fbbf24">[&quot;Python&quot;, &quot;n8n&quot;, &quot;SQL&quot;]</tspan></text>
+<text x="560" y="192" class="mono" font-size="12.5"><tspan fill="#4aa8ff">"status"</tspan><tspan fill="#8f9bb0">: </tspan><tspan fill="#3fe08a">&quot;open to work&quot;</tspan></text>
+<text x="546" y="212" class="mono" font-size="13" font-weight="400" fill="#8f9bb0" text-anchor="start" >}</text>
+<g class="entra" style="animation-delay:0.0s">
+<rect x="36.0" y="238" width="191.5" height="70" rx="10" fill="#121826" fill-opacity=".9" stroke="#243042"/>
+<rect x="36.0" y="238" width="3" height="70" rx="1.5" fill="#4aa8ff"/>
+<text x="52.0" y="258" class="mono" font-size="10.5" font-weight="600" fill="#8f9bb0" text-anchor="start" letter-spacing="1">ANOS EM INFRA</text>
+<text x="52.0" y="294" class="sans" font-size="30" font-weight="800" fill="#4aa8ff" text-anchor="start" >4+</text>
+</g>
+<g class="entra" style="animation-delay:0.1s">
+<rect x="241.5" y="238" width="191.5" height="70" rx="10" fill="#121826" fill-opacity=".9" stroke="#243042"/>
+<rect x="241.5" y="238" width="3" height="70" rx="1.5" fill="#3fe08a"/>
+<text x="257.5" y="258" class="mono" font-size="10.5" font-weight="600" fill="#8f9bb0" text-anchor="start" letter-spacing="1">PROJETOS NO AR</text>
+<text x="257.5" y="294" class="sans" font-size="30" font-weight="800" fill="#3fe08a" text-anchor="start" >0</text>
+</g>
+<g class="entra" style="animation-delay:0.2s">
+<rect x="447.0" y="238" width="191.5" height="70" rx="10" fill="#121826" fill-opacity=".9" stroke="#243042"/>
+<rect x="447.0" y="238" width="3" height="70" rx="1.5" fill="#fbbf24"/>
+<text x="463.0" y="258" class="mono" font-size="10.5" font-weight="600" fill="#8f9bb0" text-anchor="start" letter-spacing="1">EM CONSTRUÇÃO</text>
+<text x="463.0" y="294" class="sans" font-size="30" font-weight="800" fill="#fbbf24" text-anchor="start" >2</text>
+</g>
+<g class="entra" style="animation-delay:0.3s">
+<rect x="652.5" y="238" width="191.5" height="70" rx="10" fill="#121826" fill-opacity=".9" stroke="#243042"/>
+<rect x="652.5" y="238" width="3" height="70" rx="1.5" fill="#3fe08a"/>
+<text x="668.5" y="258" class="mono" font-size="10.5" font-weight="600" fill="#8f9bb0" text-anchor="start" letter-spacing="1">STATUS</text>
+<text x="668.5" y="290" class="sans" font-size="21" font-weight="800" fill="#3fe08a" text-anchor="start" >Open to work</text>
+</g>
 </svg>

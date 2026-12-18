@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="170" viewBox="0 0 430 170" role="img" aria-label="Vastera Conhecimento: Assistente consultivo por setor com citação da fonte, permissão por área e evals.">
-<title>Vastera Conhecimento: Assistente consultivo por setor com citação da fonte, permissão por área e evals.</title>
-<rect x="0.5" y="0.5" width="429" height="169" rx="10" fill="#171a20" stroke="#2a2f38"/>
-<rect x="0.5" y="0.5" width="429" height="4" rx="2" fill="#5a6170"/>
-<text x="18" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8b93a3">RAG · ASSISTENTE</text>
-<rect x="331.4" y="16" width="80.60000000000001" height="20" rx="10" fill="none" stroke="#5a6170"/>
-<circle cx="341.4" cy="26" r="5" fill="#5a6170"></circle>
-<text x="350.4" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5a6170">PLANEJADO</text>
-<text x="18" y="62" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#d8dbe2">Vastera Conhecimento</text>
-<text x="18" y="88" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b93a3">Assistente consultivo por setor com citação</text>
-<text x="18" y="107" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#8b93a3">da fonte, permissão por área e evals.</text>
-<rect x="18" y="134" width="58" height="22" rx="11" fill="#0f1115" stroke="#2a2f38"/>
-<text x="47.0" y="149" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#d8dbe2">Python</text>
-<rect x="84" y="134" width="65" height="22" rx="11" fill="#0f1115" stroke="#2a2f38"/>
-<text x="116.5" y="149" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#d8dbe2">FastAPI</text>
-<rect x="157" y="134" width="72" height="22" rx="11" fill="#0f1115" stroke="#2a2f38"/>
-<text x="193.0" y="149" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#d8dbe2">pgvector</text>
-<rect x="237" y="134" width="51" height="22" rx="11" fill="#0f1115" stroke="#2a2f38"/>
-<text x="262.5" y="149" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#d8dbe2">Evals</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="196" viewBox="0 0 432 196" role="img" aria-label="Vastera Conhecimento: Assistente consultivo por setor com citação da fonte, permissão por área e evals."><title>Vastera Conhecimento: Assistente consultivo por setor com citação da fonte, permissão por área e evals.</title><defs><linearGradient id="gC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121826"/><stop offset="1" stop-color="#0e131e"/></linearGradient><radialGradient id="gCB" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3fe08a" stop-opacity=".35"/><stop offset="1" stop-color="#3fe08a" stop-opacity="0"/></radialGradient></defs><style>.mono{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}.sans{font-family:Inter, 'Segoe UI', Helvetica, Arial, sans-serif}@keyframes pisca{0%,49%{opacity:1}50%,100%{opacity:0}}.cursor{animation:pisca 1s infinite}@keyframes pulso{0%,100%{opacity:1}50%{opacity:.3}}.pulso{animation:pulso 2s infinite}@keyframes sobe{from{transform:scaleY(0)}to{transform:scaleY(1)}}.barra{transform-box:fill-box;transform-origin:bottom;animation:sobe .9s ease-out both}@keyframes entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.entra{animation:entra .6s ease-out both}</style>
+<rect x=".5" y=".5" width="431" height="195" rx="14" fill="url(#gC)" stroke="#243042"/>
+<circle cx="392" cy="40" r="120" fill="url(#gCB)"/>
+<rect x="1" y="1" width="430" height="3" rx="1.5" fill="#3fe08a"/>
+<rect x="20" y="22" width="44" height="44" rx="12" fill="#0a0d13" stroke="#243042"/>
+<rect x="29" y="33" width="12" height="22" rx="2" fill="none" stroke="#3fe08a" stroke-width="1.6"/><rect x="43" y="33" width="12" height="22" rx="2" fill="none" stroke="#3fe08a" stroke-width="1.6"/><line x1="32" y1="40" x2="38" y2="40" stroke="#3fe08a" stroke-width="1.6"/><line x1="46" y1="40" x2="52" y2="40" stroke="#3fe08a" stroke-width="1.6"/>
+<text x="78" y="38" class="mono" font-size="10.5" font-weight="700" fill="#3fe08a" text-anchor="start" letter-spacing="1.2">RAG · ASSISTENTE</text>
+<text x="78" y="62" class="sans" font-size="20" font-weight="800" fill="#e6e9ef" text-anchor="start" >Vastera Conhecimento</text>
+<rect x="296.4" y="24" width="115.60000000000001" height="22" rx="11" fill="#0a0d13" stroke="#fbbf24"/>
+<circle cx="308.4" cy="35" r="3.5" fill="#fbbf24"/>
+<text x="317.4" y="39" class="mono" font-size="10" font-weight="700" fill="#fbbf24" text-anchor="start" >EM CONSTRUÇÃO</text>
+<text x="20" y="100" class="sans" font-size="13.5" font-weight="400" fill="#8f9bb0" text-anchor="start" >Assistente consultivo por setor com citação</text>
+<text x="20" y="120" class="sans" font-size="13.5" font-weight="400" fill="#8f9bb0" text-anchor="start" >da fonte, permissão por área e evals.</text>
+<rect x="20" y="152" width="63.2" height="24" rx="12" fill="#0a0d13" stroke="#3fe08a" stroke-opacity=".45"/>
+<text x="51.6" y="168" class="mono" font-size="11" font-weight="500" fill="#e6e9ef" text-anchor="middle" >Python</text>
+<rect x="91.2" y="152" width="70.4" height="24" rx="12" fill="#0a0d13" stroke="#3fe08a" stroke-opacity=".45"/>
+<text x="126.4" y="168" class="mono" font-size="11" font-weight="500" fill="#e6e9ef" text-anchor="middle" >FastAPI</text>
+<rect x="169.60000000000002" y="152" width="77.6" height="24" rx="12" fill="#0a0d13" stroke="#3fe08a" stroke-opacity=".45"/>
+<text x="208.40000000000003" y="168" class="mono" font-size="11" font-weight="500" fill="#e6e9ef" text-anchor="middle" >pgvector</text>
+<rect x="255.20000000000002" y="152" width="56.0" height="24" rx="12" fill="#0a0d13" stroke="#3fe08a" stroke-opacity=".45"/>
+<text x="283.20000000000005" y="168" class="mono" font-size="11" font-weight="500" fill="#e6e9ef" text-anchor="middle" >Evals</text>
 </svg>
