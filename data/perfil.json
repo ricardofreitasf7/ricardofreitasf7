@@ -1,0 +1,124 @@
+{
+  "nome": "Ricardo Freitas",
+  "usuario": "ricardofreitasf7",
+  "titulo": "Infraestrutura → IA aplicada",
+  "subtitulo": "Agentes de IA · MCP · Automação · Integrações",
+  "linkedin": "https://www.linkedin.com/in/ricardo-freitas-2aa085208/",
+  "curriculo_pdf": "curriculo/Ricardo_Freitas_Curriculo.pdf",
+  "sobre": [
+    "Mais de 4 anos em suporte, redes e infraestrutura de TI.",
+    "Atuei como FDE interno: agentes com tool calling, servidor MCP,",
+    "RAG e automações com RPA e n8n levados para uso real.",
+    "Agora construo em público a série Vastera, uma empresa fictícia",
+    "onde cada projeto resolve a dor de um setor com IA."
+  ],
+  "indicadores": [
+    {
+      "rotulo": "ANOS EM INFRA",
+      "valor": "4+",
+      "cor": "azul"
+    },
+    {
+      "rotulo": "PROJETOS NO AR",
+      "valor": "auto:no_ar",
+      "cor": "verde"
+    },
+    {
+      "rotulo": "EM CONSTRUÇÃO",
+      "valor": "auto:construcao",
+      "cor": "amarelo"
+    },
+    {
+      "rotulo": "STATUS",
+      "valor": "Open to work",
+      "cor": "verde"
+    }
+  ],
+  "projetos": [
+    {
+      "id": "radar",
+      "nome": "Radar de Vagas",
+      "repo": "radar-de-vagas",
+      "categoria": "AUTOMAÇÃO · DADOS",
+      "descricao": [
+        "Coleta vagas em várias fontes, remove duplicadas",
+        "e dá nota de aderência ao perfil, com testes."
+      ],
+      "tags": [
+        "JavaScript",
+        "Node",
+        "APIs",
+        "Testes"
+      ],
+      "status": "construcao"
+    },
+    {
+      "id": "conhecimento",
+      "nome": "Vastera Conhecimento",
+      "repo": "vastera-conhecimento",
+      "categoria": "RAG · ASSISTENTE",
+      "descricao": [
+        "Assistente consultivo por setor com citação",
+        "da fonte, permissão por área e evals."
+      ],
+      "tags": [
+        "Python",
+        "FastAPI",
+        "pgvector",
+        "Evals"
+      ],
+      "status": "planejado"
+    },
+    {
+      "id": "comercial",
+      "nome": "Vastera Comercial",
+      "repo": "vastera-comercial",
+      "categoria": "N8N · EXTRAÇÃO",
+      "descricao": [
+        "Lead e pedido automáticos: n8n, qualificação",
+        "com LLM e PDF de pedido virando JSON validado."
+      ],
+      "tags": [
+        "n8n",
+        "Webhooks",
+        "Pydantic",
+        "LLM"
+      ],
+      "status": "planejado"
+    }
+  ],
+  "stack": {
+    "IA E AGENTES": [
+      "Claude",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "RAG",
+      "Tool calling",
+      "Claude Code"
+    ],
+    "BACKEND E DADOS": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Supabase",
+      "SQL"
+    ],
+    "AUTOMAÇÃO": [
+      "n8n",
+      "RPA",
+      "Playwright",
+      "APIs REST",
+      "JavaScript"
+    ],
+    "INFRA E OBSERVABILIDADE": [
+      "Linux",
+      "Docker",
+      "Azure",
+      "Zabbix",
+      "Grafana",
+      "Prometheus",
+      "Git"
+    ]
+  }
+}
