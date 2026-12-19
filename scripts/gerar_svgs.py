@@ -112,8 +112,11 @@ def consultar_github(perfil):
         hoje = date.today()
         desde = (hoje - timedelta(days=90)).isoformat()
         for r in publicos:
-            commits = api(f"https://api.github.com/repos/{u}/{r['name']}/commits"
-                          f"?since={desde}T00:00:00Z&per_page=100")
+            try:
+                commits = api(f"https://api.github.com/repos/{u}/{r['name']}/commits"
+                              f"?since={desde}T00:00:00Z&per_page=100")
+            except urllib.error.HTTPError:  # 409 = repositório vazio
+                continue
             for c in commits:
                 if (c.get("author") or {}).get("login") != u:
                     continue  # ignora commits do bot da Action
