@@ -110,20 +110,16 @@ def consultar_github(perfil):
             if r.get("language"):
                 atividade["linguagens"][r["language"]] += 1
         hoje = date.today()
-        for pagina in (1, 2, 3):
-            eventos = api(f"https://api.github.com/users/{u}/events/public?per_page=100&page={pagina}")
-            if not eventos:
-                break
-            for ev in eventos:
-                if ev.get("type") != "PushEvent":
-                    continue
-                n = ev.get("payload", {}).get("size") or len(ev.get("payload", {}).get("commits", [])) or 1
-                d = datetime.fromisoformat(ev["created_at"].replace("Z", "+00:00")).date()
+        desde = (hoje - timedelta(days=90)).isoformat()
+        for r in publicos:
+            commits = api(f"https://api.github.com/repos/{u}/{r['name']}/commits"
+                          f"?author={u}&since={desde}T00:00:00Z&per_page=100")
+            for c in commits:
+                d = datetime.fromisoformat(c["commit"]["author"]["date"].replace("Z", "+00:00")).date()
                 semanas_atras = (hoje - d).days // 7
                 if semanas_atras < 12:
-                    atividade["semanas"][11 - semanas_atras] += n
-                if (hoje - d).days <= 90:
-                    atividade["commits_90d"] += n
+                    atividade["semanas"][11 - semanas_atras] += 1
+                atividade["commits_90d"] += 1
     except (urllib.error.HTTPError, urllib.error.URLError) as err:
         print(f"aviso: atividade: {err}")
     perfil["_atividade"] = atividade
