@@ -6,9 +6,9 @@
 <rect x="29" y="33" width="12" height="22" rx="2" fill="none" stroke="#3fe08a" stroke-width="1.6"/><rect x="43" y="33" width="12" height="22" rx="2" fill="none" stroke="#3fe08a" stroke-width="1.6"/><line x1="32" y1="40" x2="38" y2="40" stroke="#3fe08a" stroke-width="1.6"/><line x1="46" y1="40" x2="52" y2="40" stroke="#3fe08a" stroke-width="1.6"/>
 <text x="78" y="38" class="mono" font-size="10.5" font-weight="700" fill="#3fe08a" text-anchor="start" letter-spacing="1.2">RAG · ASSISTENTE</text>
 <text x="78" y="62" class="sans" font-size="20" font-weight="800" fill="#e6e9ef" text-anchor="start" >Vastera Conhecimento</text>
-<rect x="296.4" y="24" width="115.60000000000001" height="22" rx="11" fill="#0a0d13" stroke="#fbbf24"/>
-<circle cx="308.4" cy="35" r="3.5" fill="#fbbf24"/>
-<text x="317.4" y="39" class="mono" font-size="10" font-weight="700" fill="#fbbf24" text-anchor="start" >EM CONSTRUÇÃO</text>
+<rect x="354.0" y="24" width="58.0" height="22" rx="11" fill="#0a0d13" stroke="#3fe08a"/>
+<circle class="pulso" cx="366.0" cy="35" r="3.5" fill="#3fe08a"/>
+<text x="375.0" y="39" class="mono" font-size="10" font-weight="700" fill="#3fe08a" text-anchor="start" >NO AR</text>
 <text x="20" y="100" class="sans" font-size="13.5" font-weight="400" fill="#8f9bb0" text-anchor="start" >Assistente consultivo por setor com citação</text>
 <text x="20" y="120" class="sans" font-size="13.5" font-weight="400" fill="#8f9bb0" text-anchor="start" >da fonte, permissão por área e evals.</text>
 <rect x="20" y="152" width="63.2" height="24" rx="12" fill="#0a0d13" stroke="#3fe08a" stroke-opacity=".45"/>
