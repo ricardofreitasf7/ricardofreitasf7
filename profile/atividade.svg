@@ -15,8 +15,8 @@
 <rect class="barra" style="animation-delay:0.35s" x="348.0" y="183" width="35.0" height="3" rx="3" fill="#243042"/>
 <rect class="barra" style="animation-delay:0.40s" x="393.0" y="183" width="35.0" height="3" rx="3" fill="#243042"/>
 <rect class="barra" style="animation-delay:0.45s" x="438.0" y="183" width="35.0" height="3" rx="3" fill="#243042"/>
-<rect class="barra" style="animation-delay:0.50s" x="483.0" y="183" width="35.0" height="3" rx="3" fill="#243042"/>
-<rect class="barra" style="animation-delay:0.55s" x="528.0" y="56.0" width="35.0" height="130.0" rx="3" fill="url(#gBar)"/>
+<rect class="barra" style="animation-delay:0.50s" x="483.0" y="56.0" width="35.0" height="130.0" rx="3" fill="url(#gBar)"/>
+<rect class="barra" style="animation-delay:0.55s" x="528.0" y="183" width="35.0" height="3" rx="3" fill="#243042"/>
 <text x="28" y="208" class="mono" font-size="10" font-weight="400" fill="#566174" text-anchor="start" >-12 sem</text>
 <text x="568" y="208" class="mono" font-size="10" font-weight="400" fill="#566174" text-anchor="end" >hoje</text>
 <rect x="600" y="30" width="252" height="58" rx="10" fill="#0a0d13" stroke="#243042"/>
